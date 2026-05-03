@@ -160,4 +160,4 @@ Contributions are welcome! If you find a bug or have a feature request, please o
 This project is open-source. Feel free to use and modify it for your own needs.
 
 ---
-Built with ❤️ by Muhammad Saad
+Built with ❤️ by [Muhammad Saad](https://github.com/MuhammadSaadBandukda)
